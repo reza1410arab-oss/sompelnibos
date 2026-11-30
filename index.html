@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GENERATOR WD EXCEL</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <main class="container">
+
+    <header class="header">
+      <div class="logo">🥶</div>
+      <h1>SOMPEL <span>NI BOS</span></h1>
+       <p>JANGAN MALAS KOSTOL</p>
+      <div class="header-line"></div>
+      <span class="header-tag">🥶 🥶 /span>
+    </header>
+
+    <section class="panel input-panel">
+      <div class="section-heading">
+        <div class="section-number"></div>
+        <div>
+          <h2>COPY DATA WD</h2>
+          <p></p>
+        </div>
+      </div>
+
+      <textarea
+        id="source"
+        placeholder="Tempel data WD di sini..."
+        spellcheck="false"
+      ></textarea>
+
+      <div class="input-actions">
+        <button id="processBtn" class="btn btn-primary">
+          🥶 KLIK INI KOSTOL 🥶
+        </button>
+
+        <button id="clearBtn" class="btn btn-secondary">
+          🥶 LENYAPKAN 🥶
+        </button>
+      </div>
+    </section>
+
+    <div class="results-grid">
+
+      <section class="panel result-panel">
+        <div class="section-heading">
+          <div class="section-number"></div>
+          <div>
+            <h2>USER ID + REKENING</h2>
+            <p></p>
+          </div>
+        </div>
+
+        <div class="column-label">
+          <span></span>
+          <span></span>
+        </div>
+
+        <textarea
+          id="namesUsers"
+          placeholder="Hasil nama rekening dan ID..."
+          readonly
+          spellcheck="false"
+        ></textarea>
+
+        <button class="btn btn-copy" data-copy="namesUsers">
+          🥶 COPY NAMA + ID
+        </button>
+      </section>
+
+      <section class="panel result-panel">
+        <div class="section-heading">
+          <div class="section-number"></div>
+          <div>
+            <h2>NOMINAL WD</h2>
+            <p></p>
+          </div>
+        </div>
+
+        <div class="column-label single">
+          <span></span>
+        </div>
+
+        <textarea
+          id="amounts"
+          placeholder="Hasil nominal WD..."
+          readonly
+          spellcheck="false"
+        ></textarea>
+
+        <button class="btn btn-copy" data-copy="amounts">
+          🥶 COPY NOMINAL
+        </button>
+      </section>
+
+    </div>
+
+    <footer>
+      <div class="footer-line"></div>
+         <p>🥶 SOMPEL NI BOS 🥶</p>
+      <span>NEON LIME • LIGHTWEIGHT EDITION</span>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
